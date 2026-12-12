@@ -1,0 +1,34 @@
+{
+  "name": "dsh-silk-scroll",
+  "version": "0.1.0",
+  "description": "Silk Scroll — silky-smooth streaming replies in DeepSeek Harness. A damped follow keeps the transcript from snapping to the bottom while tokens arrive.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "inject": [],
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale"
+  ],
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "scroll", "smooth-scroll", "streaming", "ui"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/philmingdao/dsh-silk-scroll.git" },
+  "homepage": "https://github.com/philmingdao/dsh-silk-scroll",
+  "bugs": { "url": "https://github.com/philmingdao/dsh-silk-scroll/issues" }
+}
