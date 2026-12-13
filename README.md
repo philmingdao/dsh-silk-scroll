@@ -4,7 +4,7 @@
 
 **Silk Scroll**（前身 `dsh-smooth-scroll`）是一个纯客户端插件：只在浏览器/渲染进程里跑，不改宿主逻辑、不发送任何网络请求、不采集任何数据。
 
-![Native 硬贴 vs Silk Scroll 阻尼跟随](docs/demo.gif)
+![Native 硬贴 vs Silk Scroll 阻尼跟随](https://raw.githubusercontent.com/philmingdao/dsh-silk-scroll/main/docs/demo.gif)
 
 *左：默认行为，每帧硬贴底边；右：Silk Scroll，落后几像素后以阻尼追上。*
 
